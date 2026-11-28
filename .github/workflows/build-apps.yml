@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   app:
-    uses: drsamonline/app-builder/.github/workflows/build.yml@a1dfa124cbc55390598295a0c8be54dae33696c0   # was @main; 34fa725 predates the launcher-icon step, which the APK job needs
+    uses: drsamonline/app-builder/.github/workflows/build.yml@f181238a709f3b124dbf30e1f7c6835ccbe6321f   # was @main; 34fa725 predates the launcher-icon step, which the APK job needs
     with:
       app_name: app-image-toolkit
       app_src: docs/play
