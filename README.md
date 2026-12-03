@@ -1,5 +1,11 @@
 # Image Toolkit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-image-toolkit — Compress, resize, convert and strip the GPS from photos on your own device — nothing uploaded, no account, works offline." width="100%">
+</p>
+<!-- visual:end -->
+
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 
 <p>
